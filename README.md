@@ -85,7 +85,6 @@ I believe AI tools are not just about replacing work, but about helping individu
 
 ## Contact
 
-- GitHub: https://github.com/River5216
 - Email:2739901343@qq.com
 - Portfolio: Coming soon
 
