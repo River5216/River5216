@@ -1,5 +1,7 @@
 <div align="center">
 
+![River Gong GitHub Profile Banner](./profile-banner.png)
+
 # Hi, I'm River Gong 👋
 
 ### AI Product Explorer · Digital Media Student · Vibe-Coding Builder
